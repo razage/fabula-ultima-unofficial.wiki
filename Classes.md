@@ -38,6 +38,60 @@ This skill reduces the MP cost of summoning Arcana when the player is in Crisis.
 
 Rituals are pretty much exclusively story-based and up to interpretation, so these are not handled by the system at all. You can go to the "Roll" tab on the character sheet to make your check and discuss with your GM what is/isn't allowed.
 
+# Chimerist
+
+## Skills
+
+### Consume
+
+The system does not track HP/MP increases or decreases, so players will have to manage this MP regen manually. As well as making sure they have the right type of weapon.
+
+### Ritual Chimerism
+
+Rituals are pretty much exclusively story-based and up to interpretation, so these are not handled by the system at all. You can go to the "Roll" tab on the character sheet to make your check and discuss with your GM what is/isn't allowed.
+
+### Spell Mimic
+
+This skill lets the player steal spells from NPCs of the beast, monster, or plant type. There is a heroic skill that allows this skill to work on additional types. Players decide whether they want to use [INS + WLP] or [MIG + WLP] for the Magic Check, and this is automatically applied to all spells they steal. By default, the player can have [SL + 2] different spells, for a max of 12. They can also forget spells to learn new ones. The system does not limit the number of spells, so players will have to keep in mind how many of these spells they can actually have.
+
+To facilitate this, the GM can drag a spell from the enemy in question to the player's character sheet. The player can then edit its parameters to match their own. For instance, the accuracy check _must_ be changed to whatever set of stats they originally selected (mentioned above.) The class should be set to whatever monster you got it from, for the sake of remembering that later.
+
+# Darkblade
+
+## Skills
+
+### Agony
+
+This skill restores HP and MP to the player when they deal damage to an NPC they have a bond towards. Changes to HP and MP are not managed by the system, so players will need to apply this manually.
+
+### Dark Blood
+
+This skill gives you some resistances when you are in Crisis. Nothing toggles when you are in Crisis, so this needs to be managed manually. Players can go to the Effects tab and equip the "Dark Blood" spell effect to automatically apply this bonus.
+
+### Shadow Strike
+
+This skill allows the player to perform a special attack that does dark damage at the cost of some HP. All these rolls are possible to do with the character sheet, but there's not a shortcut to do so. HP changes are also not automated, so the player will have to adjust their HP accordingly. You could change the damage type of your weapon to dark temporarily, or you could just remember that it deals dark damage for this skill.
+
+# Elementalist
+
+## Skills
+
+### Cataclysm
+
+This skill allows the player to deal more damage with spells if they spend more MP, as long as they have an arcane weapon equipped. These adjustments could be displayed on the character sheet if the player wants to edit their spells, but ultimately this is handled manually.
+
+### Magical Artillery
+
+This skill gives you a bonus to your Magic Check based on its level if you have an arcane weapon equipped. This bonus can be applied in a couple of ways, but you'll need to verify that you have an arcane weapon manually. You can either edit your spells to have a +2 on accuracy, or you can go to the effects tab and add the `Magical Artillery` effect once for each skill rank you have.
+
+### Ritual Elementalism
+
+Rituals are pretty much exclusively story-based and up to interpretation, so these are not handled by the system at all. You can go to the "Roll" tab on the character sheet to make your check and discuss with your GM what is/isn't allowed.
+
+### Spellblade
+
+This skill lets you cast a spell through your weapon, using the weapon's accuracy check instead of your magic check. There are a lot of stipulations to which spells and what weapon types are allowed, and these must be verified manually. The easiest way to manage this would either be changing your spells to reflect this or creating a copy of each spell and having the copy reflect your weapon's accuracy check.
+
 # Necromancer
 
 The Necromancer is a class that was added in a bonus PDF available for free on the [creator's website](https://www.needgames.it/wp-content/uploads/2022/11/Fabula-Ultima-Bonus-01-Necromancer.pdf). Its abilities allow it to be useful for physical and magic damage dealing builds. The implications and theme of this class may make it not fit certain worlds, so be sure to ask your GM first.
