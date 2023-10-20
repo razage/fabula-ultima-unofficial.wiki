@@ -1,7 +1,6 @@
-# Fabula Ultima (Unofficial) for Foundry VTT
 Welcome to the wiki for the Fabula Ultima system for FoundryVTT. The purpose of this wiki is to detail some quirks of my implementation, explain my reasoning (when applicable), and explain how to handle certain things when you're running a game.
 
-## Compatibility
+# Compatibility
 
 I began work on this in Foundry 10. It _should_ still work in that, however the compendium will not port over. The spell buffs might not be very user-friendly to add yourself, so I'd recommend sticking with Foundry 11.
 
