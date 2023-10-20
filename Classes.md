@@ -12,6 +12,32 @@ Each player with the Ace of Cards class will need a deck of elements, a hand, an
 
 If you are ok with shuffling their decks, you'll want to set their permission to "limited" on the deck. Otherwise they should be made the "owner" of their discard pile and hand. If you don't mind them (potentially) viewing the order of the cards, just set all 3 to "owner" permissions.
 
+# Arcanist
+
+This is a core class. I normally don't make notes for core classes, but for my own sanity and to help you guys: Arcana is plural, Arcanum is singular.
+
+## Skills
+
+### Arcane Regeneration
+
+This skill recovers HP when an Arcanum is summoned. Arcanum are not treated as NPCs in my system and nothing heals/hurts the player automatically, so this will need to be done manually.
+
+### Bind and Summon
+
+This skill allows the Arcanist to bind and summon Arcana. This section is hidden by default and unlocked when this skill is equipped. The Arcana section is under the Spells on the "Spells" tab.
+
+When you click the edit button on an arcanum, it opens its item page which is mostly editable from the character sheet. Stuff under the effect tab is not editable on the character sheet due to Foundry's implementation of ActiveEffects. To customize that, you will have to create a new arcanum (under items) or drag the arcanum from the character sheet onto the sidebar, then edit it and drag it back to the character. That system modifies stats and resistances. If your arcanum does not need to do that, you can ignore the effects tab.
+
+Arcana are supposed to be flavored towards your world. You may want to rename or reimagine the default ones accordingly. I added all of the ones from the book, which should act as good examples. The "Merge" effect is triggered by "equipping" the arcanum in question. This is done by clicking the checkbox on the character sheet. Dismiss effects are activated when you "unequip" an arcanum. These usually deal static damage or create some kind of effect. These are not handled automatically, so you will need to tell your GM what happens during combat.
+
+### Emergency Arcanum
+
+This skill reduces the MP cost of summoning Arcana when the player is in Crisis. Since spells do not automatically deduct Mind Points, the player will have to calculate this accordingly.
+
+### Ritual Arcanism
+
+Rituals are pretty much exclusively story-based and up to interpretation, so these are not handled by the system at all. You can go to the "Roll" tab on the character sheet to make your check and discuss with your GM what is/isn't allowed.
+
 # Necromancer
 
 The Necromancer is a class that was added in a bonus PDF available for free on the [creator's website](https://www.needgames.it/wp-content/uploads/2022/11/Fabula-Ultima-Bonus-01-Necromancer.pdf). Its abilities allow it to be useful for physical and magic damage dealing builds. The implications and theme of this class may make it not fit certain worlds, so be sure to ask your GM first.
