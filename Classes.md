@@ -1,3 +1,5 @@
+This page details some of the quirks associated with the classes in Fabula Ultima. It should help you figure out how to use various skills in the system, but you will still need to book to know what they do.
+
 # Ace of Cards
 
 The Ace of Cards is a class that was added in a bonus PDF available for free on the [creator's website](https://www.needgames.it/wp-content/uploads/2023/07/Fabula-Bonus-Ace-of-Cards.pdf). Its abilities allow it to be useful for physical and magic damage dealing builds. This class requires a lot of management and will be overwhelming for your GM, especially if multiple players want to use it. Make sure your GM is ok with that before using this class.
