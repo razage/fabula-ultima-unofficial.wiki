@@ -62,10 +62,12 @@ This skill lets the player steal spells from NPCs of the beast, monster, or plan
 To facilitate this, the GM can drag a spell from the enemy in question to the player's character sheet. The player can then edit its parameters to match their own. For instance, the accuracy check _must_ be changed to whatever set of stats they originally selected (mentioned above.) The class should be set to whatever monster you got it from, for the sake of remembering that later.
 
 # Commander
-To be added
+The Commander works fine in my system. It doesn't do anything that requires new implementation. My main note about the commander is that its abilities add "complexity" to combat for the GM and player, so be aware of that. It will give a player a lot of options that they will have to manage, but that can be fun for the right kind of player.
 
 # Dancer
-To be added
+
+## Stat Bonus
+Dancer is one of the few classes that gets to pick HP or MP as a bonus. I purposefully did not assign one or the other to the class. Simply edit the class (like how you do when you level up) and add 5 to the HP or MP box.
 
 # Darkblade
 
