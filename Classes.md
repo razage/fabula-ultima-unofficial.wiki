@@ -41,7 +41,7 @@ This skill reduces the MP cost of summoning Arcana when the player is in Crisis.
 Rituals are pretty much exclusively story-based and up to interpretation, so these are not handled by the system at all. You can go to the "Roll" tab on the character sheet to make your check and discuss with your GM what is/isn't allowed.
 
 # Chanter
-To be added.
+Due to the massive number of combinations between volume, key, and tone, I will not be adding shortcuts to the magichants. All damage and recovery amounts are static depending on die size, so there's no need for roll macros. Resistances, vulnerabilities, and statuses can be applied with existing conditions. Stat bonuses can be granted with the *Awaken* conditions.
 
 # Chimerist
 
