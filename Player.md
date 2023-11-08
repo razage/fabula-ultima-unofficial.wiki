@@ -183,3 +183,7 @@
 	"notes": "Any random notes the player enters on their sheet. This field is enriched, so HTML tags may be present."
 }
 ```
+## Modifying Stats or Resistances
+Any adjustments you want to do with ActiveEffects should modify the `bonus` field for whatever you're trying change. You can subtract from this number if you are trying to apply a penalty. 
+
+Resistances should be adjusted by setting the number exactly. For example, if you want to gain resistance, you should select `upgrade` as the mode and set the value to 1. If you have an item like the Magma Ring, where it gives fire immunity and ice vulnerability while wearing it that cannot be changed, you should use `override` mode and set fire to 2 and ice to -1.
